@@ -1,74 +1,53 @@
 <div align="center">
-  <a href="https://vanta-hubx.vercel.app/">
-    <img src="screenshots/main.png" alt="VANTA Dota2 Hub desktop app" width="100%" />
-  </a>
   <h1>VANTA Dota2 Hub</h1>
-  <p>A desktop toolkit for Dota 2 cosmetics, VPK mods, and Hero Grids.</p>
+  <p><strong>Free Dota 2 skin changer for Windows and Linux</strong><br>
+  Бесплатный скинченджер для Dota 2 на Windows и Linux</p>
   <p>
-    <a href="https://vanta-hubx.vercel.app/"><img src="https://img.shields.io/badge/Project_site-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Project site" /></a>
-    <a href="https://discord.gg/m2ehQj8guX"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord" /></a>
-    <a href="https://t.me/vanta_hubx"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Telegram" /></a>
-  </p>
-  <p>
-    <a href="https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/latest"><img src="https://img.shields.io/github/v/release/artem-prime42/Vanta-Dota2-Hub?style=for-the-badge&label=Latest%20version" alt="Latest release version" /></a>
-    <a href="https://github.com/artem-prime42/Vanta-Dota2-Hub/stargazers"><img src="https://img.shields.io/github/stars/artem-prime42/Vanta-Dota2-Hub?style=for-the-badge&label=Stars" alt="GitHub stars" /></a>
+    <a href="https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/latest"><strong>Download VANTA / Скачать VANTA</strong></a>
+    · <a href="https://vanta-hubx.vercel.app/">Website</a>
+    · <a href="https://discord.gg/m2ehQj8guX">Discord</a>
+    · <a href="https://t.me/vanta_hubx">Telegram</a>
   </p>
 </div>
 
-> VANTA is an unofficial community project and is not affiliated with Valve or Dota 2.
+Pick a hero, combine items from different sets, and rotate the 3D model to see how they look together. When you're happy with the result, apply the look to your local Dota 2 installation. Only you see the changes. Your Steam inventory stays the same.
 
-VANTA Dota2 Hub is an independent Windows and Linux desktop app for managing Dota 2 mods, creating local hero cosmetic loadouts, and organizing Hero Grids. Its goal is to keep common customization workflows in one place while keeping generated cosmetics and managed game files on your computer.
+![Dota 2 hero with selected cosmetics in the VANTA loadout editor](screenshots/hero-loadout.png)
 
-## Latest release: v2.1.4
+## Get started
 
-Download the latest version from [GitHub Releases](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/latest). The current release is **v2.1.4**.
+1. Open [Downloads](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/latest) and find **Assets**.
+2. On **Windows**, run the `.exe` installer. On **Linux**, download the `.AppImage`, mark it as executable in its file properties, and open it.
+3. Close Dota 2. In VANTA, choose a hero, select items for each slot, and apply your set. Launch Dota 2 to see it in game.
 
-- **Windows:** [VANTA-Setup-2.1.4.exe](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/download/v2.1.4/VANTA-Setup-2.1.4.exe)
-- **Linux:** [VANTA-2.1.4.AppImage](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/download/v2.1.4/VANTA-2.1.4.AppImage) — run `chmod +x VANTA-2.1.4.AppImage` before launching it.
+<details>
+<summary><strong>Как выбрать и применить скины</strong></summary>
 
-Older versions and release notes are available on the [releases page](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases).
+1. Открой [страницу загрузки](https://github.com/artem-prime42/Vanta-Dota2-Hub/releases/latest) и найди раздел **Assets**.
+2. На **Windows** скачай и запусти установщик `.exe`. На **Linux** скачай файл `.AppImage`, разреши его запуск в свойствах файла и открой его.
+3. Закрой Dota 2. В VANTA выбери героя и собери свой сет из предметов разных наборов. Покрути 3D-модель, чтобы рассмотреть героя со всех сторон.
+4. Примени сет и запусти Dota 2. Изменения видны только тебе. Инвентарь Steam остаётся прежним.
 
-## What you can do
+</details>
 
-### Create hero cosmetic loadouts
+## Mods and Hero Grids
 
-- Browse bundled Dota 2 cosmetic data and choose items for individual heroes and equipment slots.
-- Preview heroes in 3D, rotate the model, and inspect a loadout before applying it.
-- Validate selected items against the local game data and generate the cosmetic VPK override on your computer.
-
-### Manage mods and your library
-
-- Import VPK mods, keep them in VANTA's library, and control their load order.
-- Combine installed mods into reusable packs, inspect pack contents, and rebuild or rename packs.
-- See game-folder VPK files that are not managed by VANTA separately from your library.
-
-### Organize Hero Grids
-
-- Browse the Hero Grid layouts bundled with the app, organized by patch and play style.
-- Apply or remove layouts and restore the previous configuration using VANTA's backups.
-
-### Connect with the community
-
-- Browse community mods, creator profiles, and discussions.
-- Sign in to manage a profile, follow creators, and use community features.
-- Community services, sign-in, and update checks need an internet connection; local cosmetics and library data remain on your device.
+- **Mod library** — import VPK files, change their load order, and group mods into reusable packs.
+- **Hero Grids** — try a different layout for the hero selection screen and restore your previous layout from a backup.
+- **Community** — browse mods, follow creators, and join discussions.
 
 ## Screenshots
 
-| Heroes | Hero loadout | Library |
-| --- | --- | --- |
-| ![Dota 2 heroes](screenshots/heroes.png) | ![Hero loadout editor](screenshots/hero-loadout.png) | ![VANTA library](screenshots/library.png) |
+| Hero selection | Mod library |
+| --- | --- |
+| ![Hero catalog](screenshots/heroes.png) | ![Installed mods](screenshots/library.png) |
 
 | Community | Other mods |
-| --- | --- | --- |
-| ![VANTA Community](screenshots/community.png) | ![Other mods](screenshots/other-mods.png) |
+| --- | --- |
+| ![Community mods](screenshots/community.png) | ![Other mods](screenshots/other-mods.png) |
 
-VANTA requires a Dota 2 installation to apply mods, loadouts, or Hero Grids. Close Dota 2 before changing game files. Community features and update checks require an internet connection.
+## Help and feedback
 
-## Project status
+[Report a bug](https://github.com/artem-prime42/Vanta-Dota2-Hub/issues) or ask for help on [Discord](https://discord.gg/m2ehQj8guX). Include your operating system and the steps that led to the problem.
 
-This public repository contains product information, screenshots, and downloadable releases. Application source code is maintained in a separate private repository.
-
-## Support
-
-Report issues or request help in the [GitHub Issues](https://github.com/artem-prime42/Vanta-Dota2-Hub/issues).
+VANTA is an independent community project unaffiliated with Valve. This repository hosts downloads, screenshots, and release notes. The application source code is private.
